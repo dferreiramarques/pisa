@@ -517,5 +517,6 @@ updCfg();renderPlayers();renderSongs();updPads();
 if(document.fonts&&document.fonts.load)document.fonts.load('40px Bungee').catch(()=>{});
 db.all().then(rs=>{if(!rs||!rs.length)return;lib=rs.map(r=>({...r,status:r.a?'ready':'queue',prog:0})).sort((a,b)=>a.title.localeCompare(b.title,'pt'));if(!sel()&&lib[0]){S.sel=lib[0].id;save()}renderSongs();runQueue()}).catch(()=>{});
 }</script>
+<p style="margin:24px auto;padding:0 16px;text-align:center;font-size:13px;opacity:.75"><a href="privacy.html" data-privacy-link style="color:inherit">Privacidade</a></p>
 </body>
 </html>
